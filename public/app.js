@@ -1,3 +1,6 @@
+import { remainingText } from "/remaining.js";
+
+const remaining = document.querySelector("#remaining");
 const list = document.querySelector("#tasks");
 const form = document.querySelector("#new-task");
 const error = document.querySelector("#error");
@@ -21,6 +24,7 @@ function renderTask(task) {
 async function refresh() {
   const tasks = await (await fetch("/api/tasks")).json();
   list.replaceChildren(...tasks.map(renderTask));
+  remaining.textContent = remainingText(tasks);
 }
 
 form.addEventListener("submit", async (event) => {
