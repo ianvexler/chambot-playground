@@ -8,6 +8,6 @@ const done = { done: true };
 test("wording for the remaining count", () => {
   assert.equal(remainingText([open, open, open]), "3 tasks left");
   assert.equal(remainingText([open, done]), "1 task left");
-  assert.equal(remainingText([done]), "All done");
-  assert.equal(remainingText([]), "All done");
+  assert.equal(remainingText([done]), "All done, nice work");
+  assert.equal(remainingText([]), "All done, nice work");
 });
