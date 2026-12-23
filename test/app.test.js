@@ -17,6 +17,12 @@ test("serves the page", async () => {
   assert.match(await response.text(), /Task list/);
 });
 
+test("serves the remaining-count script as JavaScript", async () => {
+  const response = await fetch(`${url}/remaining.js`);
+  assert.equal(response.status, 200);
+  assert.match(response.headers.get("content-type"), /javascript/);
+});
+
 test("adds and lists tasks", async () => {
   const created = await fetch(`${url}/api/tasks`, { method: "POST", body: JSON.stringify({ title: "Read" }) });
   assert.equal(created.status, 201);

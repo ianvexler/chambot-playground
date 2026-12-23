@@ -5,6 +5,7 @@ import { createTaskList } from "./tasks.js";
 const ASSETS = {
   "/": ["index.html", "text/html; charset=utf-8"],
   "/app.js": ["app.js", "text/javascript; charset=utf-8"],
+  "/remaining.js": ["remaining.js", "text/javascript; charset=utf-8"],
   "/style.css": ["style.css", "text/css; charset=utf-8"],
 };
 const MAX_BODY_BYTES = 10_000;
