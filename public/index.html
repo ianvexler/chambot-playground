@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Task list</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Task list</h1>
+      <form id="new-task">
+        <label for="title">New task</label>
+        <input id="title" name="title" required />
+        <button type="submit">Add</button>
+      </form>
+      <p id="error" role="alert"></p>
+      <ul id="tasks"></ul>
+    </main>
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>

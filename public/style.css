@@ -1,0 +1,9 @@
+body { font-family: system-ui, sans-serif; background: #f6f6f4; color: #1d1d1b; margin: 0; }
+main { max-width: 32rem; margin: 3rem auto; padding: 0 1rem; }
+form { display: flex; gap: 0.5rem; align-items: center; }
+#title { flex: 1; padding: 0.5rem; }
+#error { color: #a31515; }
+ul { list-style: none; padding: 0; }
+li { padding: 0.75rem; background: #fff; border: 1px solid #ddd; margin-bottom: 0.5rem; }
+li label { display: flex; gap: 0.5rem; }
+.done { color: #666; text-decoration: line-through; }
