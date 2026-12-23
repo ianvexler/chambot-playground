@@ -1,11 +1,11 @@
 import { test, expect } from "@playwright/test";
 
-const wording = (n: number) => (n === 0 ? "All done, nice work" : n === 1 ? "1 task left" : `${n} tasks left`);
+const wording = (n: number) => (n === 0 ? "All done, nice work" : n === 1 ? "Only 1 task left" : `${n} tasks left`);
 
 test("remaining count", async ({ page }) => {
   await page.goto("/");
   const remaining = page.locator("#remaining");
-  await expect(remaining).toHaveText(/^(All done, nice work|\d+ tasks? left)$/);
+  await expect(remaining).toHaveText(/^(All done, nice work|Only 1 task left|\d+ tasks left)$/);
   const before = await page.locator("#tasks input:not(:checked)").count();
   await expect(remaining).toHaveText(wording(before));
 
